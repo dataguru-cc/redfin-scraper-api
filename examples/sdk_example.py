@@ -1,9 +1,9 @@
 """Redfin scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Redfin APIs and prints the JSON they return:
-  - Redfin Apartments Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Redfin Property Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Redfin Property Details: $0.0022 per successful request ($2.20 per 1,000)
+  - Redfin Apartments Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Redfin Property Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Redfin Property Details: $0.0018 per successful request ($1.80 per 1,000)
 
 Setup:
     pip install -r requirements.txt
