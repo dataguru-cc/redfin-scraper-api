@@ -46,7 +46,7 @@ Search apartments and rental listings on Redfin with rent ranges, amenities, and
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/redfin/apartments`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/redfin-apartments/
 - Documentation: https://dataguru.cc/documentation/redfin-apartments/
 
@@ -148,7 +148,7 @@ Search homes for sale or rent on Redfin with prices, beds, baths, and property p
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/redfin/search`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/redfin-search/
 - Documentation: https://dataguru.cc/documentation/redfin-search/
 
@@ -260,7 +260,7 @@ Scrape complete Redfin property details, Redfin Estimate, HOA fees, schools, tax
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/redfin/property-details`
 - Price: $0.0018 per successful request ($1.80 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/redfin-property-details/
 - Documentation: https://dataguru.cc/documentation/redfin-property-details/
 
